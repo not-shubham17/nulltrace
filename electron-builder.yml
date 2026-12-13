@@ -1,0 +1,22 @@
+appId: app.nulltrace.scrubber
+productName: NULLTRACE
+directories:
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+win:
+  target:
+    - nsis
+    - portable
+mac:
+  target:
+    - dmg
+    - zip
+  category: public.app-category.utilities
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Utility
